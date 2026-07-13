@@ -1,4 +1,4 @@
-# Política de Privacidade — Decalquefacil
+
 
 **Última atualização: 13 de julho de 2026**
 
